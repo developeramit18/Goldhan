@@ -40,7 +40,7 @@ const HeroSlider = () => {
       autoplayDelay={4000}
       loop={true}
       showPagination={false}
-      showNavigation={false}
+      showNavigation={true}
       className="bg-white"
     />
   );
