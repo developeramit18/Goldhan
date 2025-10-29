@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "baseUrl": "src",
+    "paths": {
+      "common/*": ["common/*"],
+      "ReduxStore/*": ["ReduxStore/*"],
+      "pages/*": ["pages/*"],
+      "shared/*": ["shared/*"],
+      // "components/*":["components"],
+    }
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "build"]
+}
